@@ -9,7 +9,7 @@
 	"descriptionmsg": "bs-instancestatus-desc",
 	"type": "bluespice",
 	"requires": {
-		"MediaWiki": ">= 1.39.0"
+		"MediaWiki": ">= 1.47.0"
 	},
 	"MessagesDirs": {
 		"BlueSpiceInstanceStatus": "i18n"
